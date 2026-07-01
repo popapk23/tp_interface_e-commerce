@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-commerce</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--header-->
+    <header class="nav_header">
+        <nav class="nav_link">
+            <img src="images/logo.svg" alt="logo">
+            <ul class="nav_menu">
+                <li><a href="#">Collections</a></li>
+                <li><a href="#">Men</a></li>
+                <li><a href="#">Women</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <nav class="nav_icon">
+            <img src="images/icon-cart.svg" alt="pannier" class="nav_icon_pannier">
+            <img src="images/image-avatar.png" alt="profil" class="nav_icon_profil">
+        </nav>
+    </header>
+
+    <!--section articles-->
+    <section class="articles">
+        <div class="bannier">
+            <img src="images/image-product-1.jpg" alt="product" class="bannier_img">
+            <div class="bannier_nav">
+                <img src="images/image-product-1-thumbnail.jpg" alt="product" class="bannier_nav_img1">
+                <img src="images/image-product-2-thumbnail.jpg" alt="product" class="bannier_nav_img2">
+                <img src="images/image-product-3-thumbnail.jpg" alt="product" class="bannier_nav_img3">
+                <img src="images/image-product-4-thumbnail.jpg" alt="product" class="bannier_nav_img4">
+            </div>
+        </div>
+        <div class="article_content">
+            <p class="article_content_title">SNEAKER COMPANY</p>
+            <h1 class="article_content_name">Fall Limited Edition Sneakers</h1>
+            <p class="article_content_description">These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they'll withstand everything the weather can offer.</p>
+            <div class="article_content_price">
+                <div class="article_content_price_new_discount">
+                <p class="article_content_price_new">$125.00</p>
+                <p class="article_content_price_discount">50%</p>
+                </div>
+                <p class="article_content_price_old">$250.00</p>
+            </div>
+            <div class="article_content_cart">
+                <div class="article_content_cart_quantity">
+                    <img src="images/icon-minus.svg" alt="minus" class="article_content_cart_quantity_minus">
+                    <p class="article_content_cart_quantity_number">0</p>
+                    <img src="images/icon-plus.svg" alt="plus" class="article_content_cart_quantity_plus">
+                </div>
+                <button class="article_content_cart_btn">
+                    <img src="images/icon-cart.svg" alt="cart" class="article_content_cart_btn_icon">
+                   <P>Add to cart</P> 
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
